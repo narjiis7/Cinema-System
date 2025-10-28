@@ -1,0 +1,15 @@
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\bin\Debug\net9.0\CinemaSystem.exe
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\bin\Debug\net9.0\CinemaSystem.deps.json
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\bin\Debug\net9.0\CinemaSystem.runtimeconfig.json
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\bin\Debug\net9.0\CinemaSystem.dll
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\bin\Debug\net9.0\CinemaSystem.pdb
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.AssemblyInfoInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.AssemblyInfo.cs
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.dll
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\refint\CinemaSystem.dll
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.pdb
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.genruntimeconfig.cache
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\ref\CinemaSystem.dll
+C:\Users\lenovo\OneDrive\Desktop\CinemaSystem\obj\Debug\net9.0\CinemaSystem.sourcelink.json
